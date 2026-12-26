@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aansh%20Malhotra&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=GenAI%20Engineer%20%7C%20Full-Stack%20Engineer&descAlignY=58&descColor=a8b2d8&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aansh%20Malhotra&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=GenAI%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descColor=a8b2d8&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=7C83FD&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+MERN+%2F+PERN+%2B+TypeScript;Microservices+%7C+Real-Time+Systems+%7C+System+Design;Building+Production-Ready%2C+Scalable+Applications;Currently+Exploring+%E2%86%92+Generative+AI+%26+LLM+Integration)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=7C83FD&center=true&vCenter=true&width=700&lines=GenAI+Full+Stack+Developer;Building+Production-Ready%2C+Scalable+Applications;Real-Time+Systems)](https://git.io/typing-svg)
 
 <br/>
 
